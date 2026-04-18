@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Alquerque — Ein tausendjähriges Spiel für iPhone und iPad</title>
+<meta name="description" content="Alquerque ist ein klassisches Brettspiel, neu geboren für iPhone und iPad. Tritt gegen 9 charismatische KI-Gegner an, erkunde elegante Themes und spiele ein Stück Menschheitsgeschichte.">
+<meta name="theme-color" content="#c9884d">
+<meta property="og:title" content="Alquerque — Das Spiel der Könige, auf deinem iPhone">
+<meta property="og:description" content="Ein tausendjähriges Strategiespiel, neu gedacht. 9 Gegner, elegante Themes, für alle zugänglich.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE">
+<link rel="alternate" hreflang="en" href="../en/">
+<link rel="alternate" hreflang="pt" href="../pt/">
+<link rel="alternate" hreflang="es" href="../es/">
+<link rel="alternate" hreflang="fr" href="../fr/">
+<link rel="alternate" hreflang="de" href="../de/">
+<link rel="alternate" hreflang="x-default" href="../">
+<link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href="./">
+      <svg viewBox="0 0 40 40" aria-hidden="true">
+        <rect x="2" y="2" width="36" height="36" rx="7" fill="#c9884d"/>
+        <g stroke="#fff" stroke-width="1.8" fill="none">
+          <path d="M8 8 L32 8 M8 20 L32 20 M8 32 L32 32 M8 8 L8 32 M20 8 L20 32 M32 8 L32 32"/>
+          <path d="M8 8 L32 32 M32 8 L8 32 M20 8 L32 20 M32 20 L20 32 M20 8 L8 20 M8 20 L20 32"/>
+        </g>
+      </svg>
+      Alquerque
+    </a>
+    <nav class="nav">
+      <a href="#story">Geschichte</a>
+      <a href="#features">Funktionen</a>
+      <a href="#characters">Gegner</a>
+      <a href="#rules">Spielanleitung</a>
+      <a href="../support/#de">Support</a>
+    </nav>
+    <div class="lang-switch" aria-label="Sprache">
+      <a href="../en/">EN</a>
+      <a href="../pt/">PT</a>
+      <a href="../es/">ES</a>
+      <a href="../fr/">FR</a>
+      <a href="../de/" class="active">DE</a>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <span class="hero-eyebrow">✨ Ein Stück Geschichte, auf deinem Bildschirm</span>
+      <h1 class="hero-title">Alquerque</h1>
+      <p class="hero-tag">Das uralte Spiel der Könige, Schreiber und Hirten — neu geboren für iPhone und iPad.</p>
+      <p class="hero-lead">
+        Vor dem Schach. Vor dem Damespiel. Gab es <strong>Alquerque</strong>: ein Spiel aus Sprüngen,
+        Ketten und List, das über tausend Jahre lang auf Marktplätzen und in königlichen Höfen
+        gespielt wurde. Jetzt passt es in deine Tasche — mit neun charismatischen KI-Gegnern,
+        die auf dich warten.
+      </p>
+      <div class="hero-ctas">
+        <a class="btn btn-appstore" href="#" aria-label="Im App Store laden">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M17.05 20.28c-.98.95-2.05.8-3.08.35-1.09-.46-2.09-.48-3.24 0-1.44.62-2.2.44-3.06-.35C2.79 15.25 3.51 7.59 9.05 7.31c1.35.07 2.29.74 3.08.8 1.18-.24 2.31-.93 3.57-.84 1.51.12 2.65.72 3.4 1.8-3.12 1.87-2.38 5.98.48 7.13-.57 1.5-1.31 2.99-2.53 4.08zM12.03 7.25c-.15-2.23 1.66-4.07 3.74-4.25.29 2.58-2.34 4.5-3.74 4.25z"/>
+          </svg>
+          <div class="stack">
+            <span class="label-small">Laden im</span>
+            <span class="label-big">App Store</span>
+          </div>
+        </a>
+        <a class="btn btn-ghost" href="#rules">Spielanleitung →</a>
+      </div>
+      <div class="hero-meta">
+        <span>🎮 9 Gegner</span>
+        <span>🎨 4 Themes</span>
+        <span>📱 iPhone &amp; iPad</span>
+        <span>🚫 Keine Werbung</span>
+      </div>
+    </div>
+
+    <div class="board-stage" aria-hidden="true">
+      <svg viewBox="0 0 400 400">
+        <rect x="10" y="10" width="380" height="380" rx="24" fill="#fbf1dc" stroke="#a87d4e" stroke-width="3"/>
+        <g class="line">
+          <line x1="40" y1="40" x2="360" y2="40"/><line x1="40" y1="120" x2="360" y2="120"/>
+          <line x1="40" y1="200" x2="360" y2="200"/><line x1="40" y1="280" x2="360" y2="280"/>
+          <line x1="40" y1="360" x2="360" y2="360"/><line x1="40" y1="40" x2="40" y2="360"/>
+          <line x1="120" y1="40" x2="120" y2="360"/><line x1="200" y1="40" x2="200" y2="360"/>
+          <line x1="280" y1="40" x2="280" y2="360"/><line x1="360" y1="40" x2="360" y2="360"/>
+          <line x1="40" y1="40" x2="360" y2="360"/><line x1="360" y1="40" x2="40" y2="360"/>
+          <line x1="200" y1="40" x2="360" y2="200"/><line x1="360" y1="200" x2="200" y2="360"/>
+          <line x1="200" y1="360" x2="40" y2="200"/><line x1="40" y1="200" x2="200" y2="40"/>
+        </g>
+        <circle class="piece-white" cx="40" cy="40" r="16"/><circle class="piece-white" cx="120" cy="40" r="16"/>
+        <circle class="piece-white" cx="280" cy="40" r="16"/><circle class="piece-white" cx="360" cy="40" r="16"/>
+        <circle class="piece-white" cx="40" cy="120" r="16"/><circle class="piece-white" cx="200" cy="120" r="16"/>
+        <circle class="piece-white" cx="360" cy="120" r="16"/><circle class="piece-white" cx="120" cy="200" r="16"/>
+        <circle class="piece-black" cx="280" cy="200" r="16"/><circle class="piece-black" cx="40" cy="280" r="16"/>
+        <circle class="piece-black" cx="200" cy="280" r="16"/><circle class="piece-black" cx="360" cy="280" r="16"/>
+        <circle class="piece-black" cx="40" cy="360" r="16"/><circle class="piece-black" cx="120" cy="360" r="16"/>
+        <circle class="piece-black" cx="280" cy="360" r="16"/><circle class="piece-black" cx="360" cy="360" r="16"/>
+        <circle class="piece-hint" cx="200" cy="200" r="22"/>
+      </svg>
+      <div class="board-floats">
+        <div class="float-piece w"></div><div class="float-piece b"></div>
+        <div class="float-piece w"></div><div class="float-piece b"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="story" id="story">
+  <div class="container story-grid">
+    <div>
+      <span class="section-eyebrow">Ein tausendjähriges Spiel</span>
+      <h2>Älter als Schach</h2>
+      <p>
+        Archäologen fanden Alquerque-Bretter in die Steine des Tempels von Kurna
+        in Ägypten geritzt, datiert auf <strong>ca. 1400 v. Chr.</strong>
+        Maurische Karawanen brachten das Spiel durch Nordafrika auf die Iberische Halbinsel,
+        wo König Alfons X. es 1283 in seinem <em>Libro de los Juegos</em> beschrieb.
+      </p>
+      <p>
+        Als französische Spieler die Regel des obligatorischen Schlagzugs hinzufügten,
+        entwickelte sich Alquerque zu dem, was wir heute <strong>Dame</strong> nennen.
+        Doch das Original — mit seinen diagonalen <em>und</em> orthogonalen Linien,
+        seinen blitzschnellen Kettensprüngen, seiner 5×5-Intimität — hat eine eigene Seele.
+      </p>
+    </div>
+    <div class="story-timeline">
+      <div class="timeline-item"><div class="timeline-year">1400 v. Chr.</div><p class="timeline-text">Bretter in die Dächer ägyptischer Tempel geritzt.</p></div>
+      <div class="timeline-item"><div class="timeline-year">10. Jh.</div><p class="timeline-text">Arabische Gelehrte nennen es <em>al-qirq</em> und verbreiten es im Mittelmeerraum.</p></div>
+      <div class="timeline-item"><div class="timeline-year">1283</div><p class="timeline-text">Alfons X. von Kastilien verewigt die Regeln im <em>Libro de los Juegos</em>.</p></div>
+      <div class="timeline-item"><div class="timeline-year">16. Jh.</div><p class="timeline-text">Entwickelt sich an französischen Höfen zum modernen Damespiel.</p></div>
+      <div class="timeline-item"><div class="timeline-year">Heute</div><p class="timeline-text">Wiedergeboren auf deinem iPhone — Originalregeln, elegante Präsentation.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="features">
+  <div class="container">
+    <div class="section-head">
+      <span class="section-eyebrow">Für dich gemacht</span>
+      <h2>Schön, respektvoll, unterhaltsam</h2>
+      <p>Keine Werbung. Kein Tracking. Kein Schnickschnack. Einfach das Spiel, richtig gemacht.</p>
+    </div>
+    <div class="features-grid">
+      <div class="feature">
+        <div class="feature-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.39 4.84 5.34.78-3.86 3.77.91 5.31L12 14.27l-4.78 2.51.91-5.31L4.27 7.62l5.34-.78z"/></svg></div>
+        <h3>9 Gegner</h3>
+        <p>Vom neugierigen Hirten bis zum schlauen Sultan — jeder spielt auf seine Weise, mit eigener Persönlichkeit.</p>
+      </div>
+      <div class="feature">
+        <div class="feature-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3a9 9 0 100 18 9 9 0 000-18zm0 2a7 7 0 110 14 7 7 0 010-14zm0 2v5l3.5 3.5"/></svg></div>
+        <h3>Durchdachte KI</h3>
+        <p>Minimax mit Alpha-Beta-Pruning und Transpositionstabellen. Schnell auf jedem Gerät, fordernd auf jeder Stufe.</p>
+      </div>
+      <div class="feature">
+        <div class="feature-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 4h16v4H4zm0 6h10v10H4zm12 0h4v10h-4z"/></svg></div>
+        <h3>Vier Themes</h3>
+        <p>Marmor, Zeder, Mitternacht, Aurora — jedes Theme verändert Brett, Figuren und Soundtrack.</p>
+      </div>
+      <div class="feature">
+        <div class="feature-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M5 3h14a2 2 0 012 2v14a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2zm2 4h4v4H7V7zm6 0h4v4h-4V7zm-6 6h4v4H7v-4zm6 0h4v4h-4v-4z"/></svg></div>
+        <h3>iPhone &amp; iPad</h3>
+        <p>Eine universelle App, die sich jedem Bildschirm anpasst — vom iPhone SE bis zum 13″-iPad Pro.</p>
+      </div>
+      <div class="feature">
+        <div class="feature-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 100 20 10 10 0 000-20zm-1 5h2v6h-2V7zm0 8h2v2h-2v-2z"/></svg></div>
+        <h3>Privat gestaltet</h3>
+        <p>Keine Werbung, keine Tracker, keine Konten. Deine Spiele bleiben auf deinem Gerät.</p>
+      </div>
+      <div class="feature">
+        <div class="feature-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2zm0 3a3 3 0 110 6 3 3 0 010-6zm0 14.2c-2.5 0-4.7-1.3-6-3.2.1-2 4-3.1 6-3.1s5.9 1.1 6 3.1c-1.3 1.9-3.5 3.2-6 3.2z"/></svg></div>
+        <h3>Barrierefrei</h3>
+        <p>Vollständige VoiceOver-Unterstützung, Dynamic Type, Reduzierte Bewegung, Farbblindheits-Modi.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="characters" id="characters">
+  <div class="container">
+    <div class="section-head">
+      <span class="section-eyebrow">Triff deine Rivalen</span>
+      <h2>Neun Gegner, drei Stufen</h2>
+      <p>Wähle deine Herausforderung — oder erklimm die Leiter, einen Charakter nach dem anderen.</p>
+    </div>
+    <div class="tier-row tier-apprentice">
+      <div class="tier-head"><span class="tier-name">Lehrling</span><span class="tier-tag">Ränge 1–3 • Sanfter Einstieg</span></div>
+      <div class="char-row">
+        <div class="char"><div class="char-avatar">🐑</div><h4 class="char-name">Hirte</h4><p class="char-role">Lernt mit dir</p></div>
+        <div class="char"><div class="char-avatar">🛠️</div><h4 class="char-name">Lehrling</h4><p class="char-role">Probiert alles</p></div>
+        <div class="char"><div class="char-avatar">🧑‍🌾</div><h4 class="char-name">Bauer</h4><p class="char-role">Geduldig und beständig</p></div>
+      </div>
+    </div>
+    <div class="tier-row tier-learned">
+      <div class="tier-head"><span class="tier-name">Gelehrt</span><span class="tier-tag">Ränge 4–6 • Taktik und Fallen</span></div>
+      <div class="char-row">
+        <div class="char"><div class="char-avatar">✍️</div><h4 class="char-name">Schreiber</h4><p class="char-role">Rechnet voraus</p></div>
+        <div class="char"><div class="char-avatar">🕌</div><h4 class="char-name">Gelehrter</h4><p class="char-role">Studiert deinen Stil</p></div>
+        <div class="char"><div class="char-avatar">🎓</div><h4 class="char-name">Meister</h4><p class="char-role">Bestraft Fehler</p></div>
+      </div>
+    </div>
+    <div class="tier-row tier-noble">
+      <div class="tier-head"><span class="tier-name">Adlig</span><span class="tier-tag">Ränge 7–9 • Eine echte Herausforderung</span></div>
+      <div class="char-row">
+        <div class="char"><div class="char-avatar">⚔️</div><h4 class="char-name">Kommandant</h4><p class="char-role">Unerbittlicher Angreifer</p></div>
+        <div class="char"><div class="char-avatar">👑</div><h4 class="char-name">Wesir</h4><p class="char-role">Strategischer Kopf</p></div>
+        <div class="char"><div class="char-avatar">🌟</div><h4 class="char-name">Sultan</h4><p class="char-role">Die ultimative Prüfung</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="rules">
+  <div class="container">
+    <div class="section-head">
+      <span class="section-eyebrow">Leicht zu lernen</span>
+      <h2>Spielanleitung</h2>
+      <p>Fünf Regeln. Ein Leben voller Strategie.</p>
+    </div>
+    <div class="rules-grid">
+      <ol class="rule-list">
+        <li><strong>Das Brett</strong><span>Ein 5×5-Gitter, 25 Schnittpunkte, verbunden durch orthogonale und diagonale Linien.</span></li>
+        <li><strong>Ziehen</strong><span>Schiebe eine Figur einen Schritt entlang einer Linie zu einem leeren Schnittpunkt.</span></li>
+        <li><strong>Schlagen</strong><span>Überspringe eine benachbarte gegnerische Figur, um sie vom Brett zu nehmen.</span></li>
+        <li><strong>Kettensprünge</strong><span>Ist ein weiterer Schlag möglich, musst du weiterspringen — auch in eine andere Richtung.</span></li>
+        <li><strong>Gewinnen</strong><span>Schlage alle gegnerischen Figuren oder lass ihn ohne gültige Züge zurück.</span></li>
+      </ol>
+      <div class="board-stage">
+        <svg viewBox="0 0 400 400">
+          <rect x="10" y="10" width="380" height="380" rx="24" fill="#fbf1dc" stroke="#a87d4e" stroke-width="3"/>
+          <g class="line">
+            <line x1="40" y1="40" x2="360" y2="40"/><line x1="40" y1="120" x2="360" y2="120"/>
+            <line x1="40" y1="200" x2="360" y2="200"/><line x1="40" y1="280" x2="360" y2="280"/>
+            <line x1="40" y1="360" x2="360" y2="360"/><line x1="40" y1="40" x2="40" y2="360"/>
+            <line x1="120" y1="40" x2="120" y2="360"/><line x1="200" y1="40" x2="200" y2="360"/>
+            <line x1="280" y1="40" x2="280" y2="360"/><line x1="360" y1="40" x2="360" y2="360"/>
+            <line x1="40" y1="40" x2="360" y2="360"/><line x1="360" y1="40" x2="40" y2="360"/>
+            <line x1="200" y1="40" x2="360" y2="200"/><line x1="360" y1="200" x2="200" y2="360"/>
+            <line x1="200" y1="360" x2="40" y2="200"/><line x1="40" y1="200" x2="200" y2="40"/>
+          </g>
+          <circle class="piece-white" cx="120" cy="280" r="16"/>
+          <circle class="piece-black" cx="200" cy="200" r="16" opacity=".4"/>
+          <circle class="piece-hint" cx="280" cy="120" r="22"/>
+          <path d="M120 280 Q 200 130 280 120" fill="none" stroke="#c9884d" stroke-width="3" stroke-dasharray="6 6" opacity=".8"/>
+        </svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="container" style="max-width:none;padding:0">
+  <section class="cta-band">
+    <h2>Bereit zu spielen?</h2>
+    <p>Kostenlos. Keine Werbung. Nur du, ein 5×5-Brett und tausend Jahre Strategie.</p>
+    <a class="btn btn-appstore" href="#">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M17.05 20.28c-.98.95-2.05.8-3.08.35-1.09-.46-2.09-.48-3.24 0-1.44.62-2.2.44-3.06-.35C2.79 15.25 3.51 7.59 9.05 7.31c1.35.07 2.29.74 3.08.8 1.18-.24 2.31-.93 3.57-.84 1.51.12 2.65.72 3.4 1.8-3.12 1.87-2.38 5.98.48 7.13-.57 1.5-1.31 2.99-2.53 4.08zM12.03 7.25c-.15-2.23 1.66-4.07 3.74-4.25.29 2.58-2.34 4.5-3.74 4.25z"/>
+      </svg>
+      <div class="stack">
+        <span class="label-small">Laden im</span>
+        <span class="label-big">App Store</span>
+      </div>
+    </a>
+  </section>
+</div>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col footer-brand">
+        <a class="brand" href="./">
+          <svg viewBox="0 0 40 40" aria-hidden="true">
+            <rect x="2" y="2" width="36" height="36" rx="7" fill="#c9884d"/>
+            <g stroke="#fff" stroke-width="1.8" fill="none"><path d="M8 8 L32 8 M8 20 L32 20 M8 32 L32 32 M8 8 L8 32 M20 8 L20 32 M32 8 L32 32"/><path d="M8 8 L32 32 M32 8 L8 32"/></g>
+          </svg>
+          Alquerque
+        </a>
+        <p>Das tausendjährige Spiel der Könige und Hirten. Wiedergeboren für Apple-Geräte.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Entdecken</h4>
+        <ul>
+          <li><a href="#story">Geschichte</a></li>
+          <li><a href="#features">Funktionen</a></li>
+          <li><a href="#characters">Gegner</a></li>
+          <li><a href="#rules">Spielanleitung</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>App</h4>
+        <ul>
+          <li><a href="#">Herunterladen</a></li>
+          <li><a href="../support/#de">Support</a></li>
+          <li><a href="../privacy/#de">Datenschutzerklärung</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Kontakt</h4>
+        <ul>
+          <li><a href="https://github.com/fagnercandido">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/fagnercandido">LinkedIn</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>© 2026 Fagner Candido. Mit Geduld in Portugal gemacht.</div>
+      <div class="lang-switch">
+        <a href="../en/">EN</a>
+        <a href="../pt/">PT</a>
+        <a href="../es/">ES</a>
+        <a href="../fr/">FR</a>
+        <a href="../de/" class="active">DE</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

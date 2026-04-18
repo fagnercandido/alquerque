@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Alquerque</title>
+<meta name="description" content="Alquerque — a thousand-year-old strategy game for iPhone and iPad.">
+<link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+<link rel="alternate" hreflang="en" href="./en/">
+<link rel="alternate" hreflang="pt" href="./pt/">
+<link rel="alternate" hreflang="es" href="./es/">
+<link rel="alternate" hreflang="fr" href="./fr/">
+<link rel="alternate" hreflang="de" href="./de/">
+<link rel="alternate" hreflang="x-default" href="./en/">
+<script>
+  // Redirect to user's browser language — fall back to English
+  (function () {
+    var supported = ['en', 'pt', 'es', 'fr', 'de'];
+    var lang = (navigator.language || navigator.userLanguage || 'en').slice(0, 2).toLowerCase();
+    if (supported.indexOf(lang) === -1) lang = 'en';
+    location.replace(lang + '/');
+  })();
+</script>
+<meta http-equiv="refresh" content="0; url=en/">
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+         display: flex; align-items: center; justify-content: center;
+         min-height: 100vh; margin: 0; background: #fbf6ec; color: #2c1e12; }
+  .wait { text-align: center; }
+  .wait h1 { font-family: "Cormorant Garamond", Georgia, serif; font-size: 3rem; margin: 0 0 .4em; color: #c9884d; }
+  .wait a  { color: #a3672f; font-weight: 600; }
+</style>
+</head>
+<body>
+  <div class="wait">
+    <h1>Alquerque</h1>
+    <p>Redirecting…</p>
+    <p>
+      <a href="en/">English</a> ·
+      <a href="pt/">Português</a> ·
+      <a href="es/">Español</a> ·
+      <a href="fr/">Français</a> ·
+      <a href="de/">Deutsch</a>
+    </p>
+  </div>
+</body>
+</html>
